@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">پرامپت‌ها</string>
+    <string name="mode_slideshow">حالت اسلاید</string>
+    <string name="mode_review">حالت مرور لایتنر</string>
+    <string name="btn_next">بعدی</string>
+    <string name="btn_previous">قبلی</string>
+    <string name="leitner_very_hard">خیلی سخت</string>
+    <string name="leitner_very_hard_time">۱ دقیقه</string>
+    <string name="leitner_hard">سخت</string>
+    <string name="leitner_hard_time">۵ دقیقه</string>
+    <string name="leitner_medium">نیمه سخت</string>
+    <string name="leitner_medium_time">۱ روز</string>
+    <string name="leitner_easy">آسان</string>
+    <string name="leitner_easy_time">۳ روز</string>
+    <string name="leitner_very_easy">خیلی آسان</string>
+    <string name="leitner_very_easy_time">۱ هفته</string>
+    <string name="leitner_done">تمام</string>
+    <string name="leitner_done_time">۳۰ روز</string>
+    <string name="settings_title">تنظیمات زمان‌بندی اسلاید</string>
+    <string name="settings_english_duration">مدت نمایش جمله انگلیسی</string>
+    <string name="settings_gap_duration">وقفه قبل از ترجمه فارسی</string>
+    <string name="settings_persian_duration">مدت نمایش ترجمه فارسی</string>
+    <string name="settings_category_filter">دسته‌بندی پرامپت‌ها</string>
+    <string name="settings_jump_to">رفتن به شماره جمله</string>
+    <string name="settings_reset_leitner">بازنشانی جعبه لایتنر</string>
+    <string name="stats_title">آمار جعبه لایتنر</string>
+    <string name="phase_english">در حال نمایش جمله انگلیسی</string>
+    <string name="phase_gap">وقفه تفکر</string>
+    <string name="phase_persian">در حال نمایش ترجمه فارسی</string>
+    <string name="cd_settings">تنظیمات</string>
+    <string name="cd_stats">آمار و جملات حذف‌شده</string>
+    <string name="cd_play_pause">پخش یا توقف اسلاید</string>
+    <string name="cd_reveal">نمایش ترجمه</string>
+    <string name="cd_open_book">آیکون کتاب باز</string>
+</resources>
